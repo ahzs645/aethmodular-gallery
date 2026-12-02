@@ -3,9 +3,9 @@
 GitHub Pages site for the interactive gallery in [ahzs645/aethmodular](https://github.com/ahzs645/aethmodular)
 (`gallery/`). **Live page:** https://projects.ahmadjalil.com/aethmodular-gallery/
 
-Latest successful publication: [aethmodular `d50e4428d35c686746bc2771601435f46d327edb`](https://github.com/ahzs645/aethmodular/commit/d50e4428d35c686746bc2771601435f46d327edb)
+Latest successful publication: [aethmodular `393a2d00db3632d3936399f4b4349d3949b39aba`](https://github.com/ahzs645/aethmodular/commit/393a2d00db3632d3936399f4b4349d3949b39aba)
 with [data snapshot `data-73ffb67b3944`](https://github.com/ahzs645/aethmodular-gallery/releases/tag/data-73ffb67b3944).
-[Deployment run](https://github.com/ahzs645/aethmodular-gallery/actions/runs/46484443022).
+[Deployment run](https://github.com/ahzs645/aethmodular-gallery/actions/runs/46961161976).
 
 Published with `gallery/share/publish_pages.py`: the data (`gallery/app/public/data`, machine paths
 scrubbed) is a release of this repo (`data-<hash>`, asset `gallery-data.tar.gz`), and
